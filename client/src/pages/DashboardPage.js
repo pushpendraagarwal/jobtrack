@@ -95,7 +95,7 @@ const DashboardPage = () => {
 
       {stats.total === 0 && (
         <div className="empty-cta">
-          <h3>🚀 Start tracking your applications!</h3>
+          <h3>Start tracking your applications!</h3>
           <p>Add your first job application and stay organized throughout your job search.</p>
           <Link to="/applications/new" className="btn btn-primary">
             <Plus size={16} /> Add Your First Application
